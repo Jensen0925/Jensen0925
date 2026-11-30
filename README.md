@@ -2,7 +2,7 @@
 
 # Hi, I'm Jensen Huang 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=560&lines=TypeScript+Full-Stack+Engineer;AI-native+Product+Builder;NestJS+%2B+Next.js+%2B+PostgreSQL" alt="TypeScript Full-Stack Engineer · AI-native Product Builder" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=560&lines=TypeScript+Full-Stack+Engineer;AI-native+Product+Builder;Agent+Tooling+%26+Model+Integrations;NestJS+%2B+Next.js+%2B+PostgreSQL" alt="TypeScript Full-Stack Engineer · AI-native Product Builder · Agent Tooling &amp; Model Integrations" />
 
 **TypeScript 全栈工程师 · AI Native 产品构建者**
 
@@ -20,9 +20,10 @@
 
 - **TypeScript full-stack engineer** — I build across the whole path, from browser-side SDKs to NestJS services and Next.js frontends.
 - **AI-native product builder** — interested in how agents, MCP and RAG actually land in production, not just in demos.
+- **Recent focus** — building [Doubao Dock](https://github.com/Jensen0925/dsh-doubao-dock) and [CodeArts Dock](https://github.com/Jensen0925/dsh-codearts-dock), unofficial DeepSeek Harness plugins for model access, account management and tool calling.
 - **Obsessed with engineering details** — monorepo hygiene, resumable uploads, type-safe API contracts, CI and local dev ergonomics.
 - Currently based in **Shenzhen**, building AI application platforms and data-heavy web apps.
-- 中文简介：TypeScript 全栈工程师，专注 AI Native 产品与工程化实践，坐标深圳。
+- 中文简介：TypeScript 全栈工程师，专注 AI Native 产品与工程化实践，近期在做 DeepSeek Harness 插件与模型接入，坐标深圳。
 
 ---
 
@@ -67,7 +68,9 @@
 
 | Project | What it is | Stack |
 | :------ | :--------- | :---- |
-| **[AI-Agents](https://github.com/Jensen0925/AI-Agents)** | AI chat + admin console in one monorepo, with a NestJS API and PostgreSQL/pgvector search<br><sub>AI 聊天端 + 管理端的 monorepo 平台</sub> | `Next.js 15` `NestJS` `pgvector` |
+| **[Doubao Dock · 豆包驿站](https://github.com/Jensen0925/dsh-doubao-dock)** | Unofficial Doubao Work provider for DeepSeek Harness, with browser login, multiple accounts, streaming replies and Harness tool handoff<br><sub>豆包「工作」模型接入，支持浏览器登录、多账号与工具交接</sub> | `TypeScript` `Node.js` `DeepSeek Harness` |
+| **[CodeArts Dock · 码道驿站](https://github.com/Jensen0925/dsh-codearts-dock)** | Unofficial Huawei Cloud CodeArts provider for DeepSeek Harness, with multiple accounts, credit tracking, model configuration and tool calling<br><sub>华为云码道模型接入，支持多账号、积分查看与模型配置</sub> | `TypeScript` `Node.js` `DeepSeek Harness` |
+| **[CloudSage (AI-Agents)](https://github.com/Jensen0925/AI-Agents)** | AI chat + admin console in one monorepo, with a NestJS API and PostgreSQL/pgvector search<br><sub>AI 聊天端 + 管理端的 monorepo 平台</sub> | `Next.js 15` `NestJS` `pgvector` |
 | **[windy](https://github.com/Jensen0925/windy)** | China-focused weather platform for wind, temperature, precipitation and solar irradiance<br><sub>面向中国的天气预报平台</sub> | `Bun` `Next.js` `PostGIS` |
 | **[upload-SDK](https://github.com/Jensen0925/upload-SDK)** | Chunked large-file upload SDK with a shared event model and resumable transfer<br><sub>大文件分片上传 SDK，支持断点续传</sub> | `TypeScript` `NestJS` `Monorepo` |
 | **[ABT-SDK](https://github.com/Jensen0925/ABT-SDK)** | A/B testing SDK with traffic splitting and experiment pruning, for React / Vue / Vite / Webpack / server<br><sub>A/B 测试 SDK，多端接入</sub> | `TypeScript` `React` `Vue` |
@@ -86,9 +89,9 @@
 <img src="https://streak-stats.demolab.com?user=Jensen0925&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Jensen0925/Jensen0925/profile-snake-contrib/github-user-contribution-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Jensen0925/Jensen0925/profile-snake-contrib/github-user-contribution.svg" />
-  <img alt="Contribution snake" src="https://cdn.jsdelivr.net/gh/Jensen0925/Jensen0925/profile-snake-contrib/github-user-contribution.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile-snake-contrib/github-user-contribution-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-snake-contrib/github-user-contribution.svg" />
+  <img alt="Contribution snake" src="profile-snake-contrib/github-user-contribution.svg" />
 </picture>
 
 </div>
