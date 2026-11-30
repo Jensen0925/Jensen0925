@@ -77,6 +77,8 @@
 | **[request-SDK](https://github.com/Jensen0925/request-SDK)** | Request layer split into core / adapters / bus / codegen packages<br><sub>请求层封装，四层拆包</sub> | `TypeScript` `MSW` `Vitest` |
 | **[image-saas](https://github.com/Jensen0925/image-saas)** | Image SaaS app with authentication and a Drizzle data layer<br><sub>图片 SaaS 应用，带鉴权与 Drizzle 数据层</sub> | `Next.js` `Drizzle` `Postgres` |
 
+Install Harness plugins / 插件安装入口：[Doubao Dock · 豆包驿站](https://www.npmjs.com/package/dsh-doubao-dock) · [CodeArts Dock · 码道驿站](https://www.npmjs.com/package/dsh-codearts-dock)
+
 ---
 
 ## GitHub Stats
